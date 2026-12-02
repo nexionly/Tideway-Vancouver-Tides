@@ -16,8 +16,25 @@
 
 ---
 
+## Screenshots
+
 <p align="center">
-  <img src="app/src/main/res/drawable/img_hero_ocean_1796170213447.jpg" alt="Coastal ocean telemetry backdrop" width="100%" />
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="docs/screenshots/tides.jpg" alt="Tideway Tides Screen" width="260" /><br />
+        <sub><b>Tides</b> — Live height, extremes &amp; 48h curve</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="docs/screenshots/uv.jpg" alt="Tideway UV &amp; Sun Safety Screen" width="260" /><br />
+        <sub><b>UV &amp; Sun</b> — Cloud attenuation &amp; skin safety</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="docs/screenshots/water.jpg" alt="Tideway Water Quality Screen" width="260" /><br />
+        <sub><b>Water Quality</b> — Beaches, favorites &amp; VCH</sub>
+      </td>
+    </tr>
+  </table>
 </p>
 
 ## Overview
