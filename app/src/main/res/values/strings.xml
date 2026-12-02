@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Tideway</string>
+
+    <!-- Navigation -->
+    <string name="nav_tides">Tides</string>
+    <string name="nav_uv">UV</string>
+    <string name="nav_beaches">Water</string>
+
+    <!-- Common / Top Bar / Settings -->
+    <string name="station_label">Point Atkinson · 07795</string>
+    <string name="region_label">Vancouver, BC</string>
+    <string name="action_refresh">Refresh marine data</string>
+    <string name="action_preferences">Units and appearance</string>
+    <string name="offline_cached_badge">Offline · Cached</string>
+    <string name="syncing_badge">Syncing</string>
+    <string name="preferences_title">Display &amp; Units</string>
+    <string name="units_section_label">Measurement Units</string>
+    <string name="units_metric">Metric (m, °C, km/h)</string>
+    <string name="units_imperial">Imperial (ft, °F, mph)</string>
+    <string name="theme_section_label">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Coastal Light</string>
+    <string name="theme_dark">Ocean Dark</string>
+    <string name="vancouver_time_prefix">Vancouver</string>
+    <string name="error_retry">Retry</string>
+
+    <!-- Tides Screen -->
+    <string name="tide_status_rising">Rising</string>
+    <string name="tide_status_falling">Falling</string>
+    <string name="tide_next_high">Next High</string>
+    <string name="tide_next_low">Next Low</string>
+    <string name="tide_today_range">Today\'s Range</string>
+    <string name="tide_wind_label">Coastal Wind</string>
+    <string name="tide_daylight_label">Daylight</string>
+    <string name="tide_chart_title">48-Hour Tide Curve</string>
+    <string name="tide_chart_scrub_hint">Drag chart to inspect</string>
+    <string name="tide_empty_message">Connect to load live Point Atkinson tide predictions.</string>
+    <string name="cd_tide_hero_bg">Pacific ocean surface waves</string>
+
+    <!-- UV Screen -->
+    <string name="uv_peak_label">Today\'s Peak</string>
+    <string name="uv_cloud_attenuation">Cloud Attenuation</string>
+    <string name="uv_clear_sky_compare">Clear-Sky UV</string>
+    <string name="uv_safe_exposure_title">Safe Unshaded Exposure</string>
+    <string name="uv_skin_type_label">Fitzpatrick Skin Type</string>
+    <string name="uv_chart_title">Daylight UV Curve</string>
+    <string name="uv_chart_scrub_hint">Drag curve for hourly UV</string>
+    <string name="uv_low_night_safe">Minimal UV — safe without protection</string>
+    <string name="uv_empty_message">Connect to load live Vancouver UV and cloud forecasts.</string>
+    <string name="cd_uv_hero_bg">Pacific coastal sky and sunlight</string>
+
+    <!-- Water Quality / Beaches Screen -->
+    <string name="water_ecoli_label">E. coli Geometric Mean</string>
+    <string name="water_ecoli_threshold">Health Canada limit: 200 CFU / 100 mL</string>
+    <string name="water_temp_label">Water Temp</string>
+    <string name="water_salinity_label">Salinity</string>
+    <string name="water_waves_label">Surface Swell</string>
+    <string name="water_sampled_label">VCH Sampling</string>
+    <string name="water_verify_vch">Verify on VCH</string>
+    <string name="water_search_placeholder">Search Vancouver beaches…</string>
+    <string name="water_favorites_section">Favorites</string>
+    <string name="water_all_beaches_section">All Beaches</string>
+    <string name="water_status_safe">Safe for Swimming</string>
+    <string name="water_status_advisory">Swimming Advisory</string>
+    <string name="water_status_closed">Beach Closed</string>
+    <string name="water_status_off_season">Off-Season Monitoring</string>
+    <string name="water_off_season_note">VCH routine E. coli testing runs May–Sept. Live sea temperature shown.</string>
+    <string name="cd_toggle_favorite">Toggle favorite beach</string>
+    <string name="cd_clear_search">Clear beach search</string>
+    <string name="cd_shore_hero_bg">Clear Pacific coastal water over pebbles</string>
+</resources>
