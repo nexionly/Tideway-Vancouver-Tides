@@ -108,6 +108,20 @@ Offline-First Repositories (TideRepository · UvRepository · WaterQualityReposi
 
 ---
 
+## Automated APK Releases (GitHub Actions)
+
+This repository includes a ready-to-use GitHub Actions workflow ([`.github/workflows/release-apk.yml`](.github/workflows/release-apk.yml)) that tests, builds, and publishes an installable `.apk` directly to **GitHub Releases**:
+
+- **Push a version tag** (e.g., `git tag v1.0.0 && git push origin v1.0.0`), **or**
+- Open the **Actions** tab on GitHub, select **Build & Release Android APK**, and click **Run workflow**.
+
+By default it builds immediately with zero secrets required. To sign official release builds instead, add three repository secrets under **Settings → Secrets and variables → Actions**:
+- `KEYSTORE_BASE64` — Base64-encoded `.jks` keystore (key alias `upload`)
+- `STORE_PASSWORD` — Keystore password
+- `KEY_PASSWORD` — Key password
+
+---
+
 ## GitHub Pages Showcase
 
 A static project landing page is included in [`docs/index.html`](docs/index.html). To publish it on GitHub Pages:
